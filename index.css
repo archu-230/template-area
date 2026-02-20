@@ -1,0 +1,23 @@
+.one { grid-area: one; }
+.two { grid-area: two; }
+.three { grid-area: three; }
+.four { grid-area: four; }
+.five { grid-area: five; }
+
+.main {
+  display: grid;
+  grid-template-areas:
+  'one one one one one'
+  'two three three three four'
+  'two five five five five';
+  grid-gap: 10px;
+  background-color: blueviolet;
+  padding: 10px;
+}
+
+.grid {
+  background-color: crimson;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 30px;
+}
